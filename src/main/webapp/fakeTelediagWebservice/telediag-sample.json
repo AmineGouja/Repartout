@@ -1,0 +1,25 @@
+{
+"protocol": "Telediag-2.1",
+"timestamp": 1761386532000,
+"equipment": {
+"name": "Machine de découpe laser",
+"location": "Atelier A / Ligne 3",
+"serialNumber": "A312102"
+},
+"eventType": "FAULT",
+"severity": "CRITICAL",
+"status": "ACTIVE",
+"fault": {
+"code": "ERR-LASER-002",
+"description": "Perte de puissance du laser - intensité en dessous du seuil minimal",
+"detectedBy": "Capteur de puissance LP-06",
+"suggestedActions": [
+"Vérifier l'alimentation du module laser",
+"Contrôler le refroidissement",
+"Contacter un technicien si le problème persiste"
+]
+},
+"reportedBy": {
+"source": "system"
+}
+}
